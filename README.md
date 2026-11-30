@@ -1,7 +1,8 @@
 ### Olá, eu sou a Patrícia Moreira! 👋
 
-🎓 Estudante de Sistemas de Informação (UFVJM), com foco em desenvolvimento back-end e Inteligência Artificial aplicada.
-💻 Construindo experiência prática com Python, Java, APIs REST e bancos de dados relacionais, aplicando fluxo ágil (issues, PRs, sprints) nos meus projetos.
+🎓 Graduanda em **Sistemas de Informação (UFVJM)**, com foco em **Desenvolvimento Back-end, Automação e Inteligência Artificial Aplicada**.  
+🔬 Ex-bolsista de Iniciação Científica (**FAPEMIG**), atuando com modelos de Machine Learning (Random Forest) e automação de análise de dados.  
+💻 Desenvolvo soluções em **Python** e **Java (POO)**, integrando **APIs REST**, bancos relacionais (**SQL/PostgreSQL**) e agentes baseados em lógica, com fluxo colaborativo via Git Flow, code reviews e sprints.  
 🌱 Também estudo inglês e japonês por interesse pessoal.
 ## 🚀 Tecnologias & Ferramentas
 
