@@ -24,7 +24,7 @@
 ## 🔨 Projetos em destaque
 
 - 🧠 **Wumpus World AI** — implementação em trio de agente lógico baseado em conhecimento e inferência em ambiente parcialmente observável · Python · POO · `pygame-ce` · Git Flow
-- 🌐 **Mural de Egressos (DECOM/UFVJM)** — liderança técnica da entrega em produção em servidor Apache 2 (gestão de equipe, processo de domínio institucional e correção de encoding `ISO-8859-1` em produção)
+
 
 ## 📫 Contato
 
