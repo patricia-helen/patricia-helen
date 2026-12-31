@@ -3,7 +3,6 @@
 **Analista de Dados | SQL, PostgreSQL, Power BI & Python**
 
 📊 Atuação voltada a **Análise de Dados, SQL, Power BI e Python**, unindo modelagem relacional, visualização de dados e fundamentos de software para estruturar informações e apoiar decisões com rigor técnico.  
-
 🌱 Aprofundando estudos em **SQL analítico, Power BI, Python para dados, estatística e inglês técnico** (além de japonês por interesse pessoal).
 
 ## 🚀 Tecnologias & Ferramentas
@@ -28,7 +27,7 @@
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patricia-helen/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patriciamoreiradev/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@patriciamoreiradev)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/patriciamoreiradev/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patricianeleh00@gmail.com)
