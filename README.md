@@ -3,9 +3,7 @@
 **Analista de Dados | SQL, PostgreSQL, Power BI & Python**
 
 📊 Atuação voltada a **Análise de Dados, SQL, Power BI e Python**, unindo modelagem relacional, visualização de dados e fundamentos de software para estruturar informações e apoiar decisões com rigor técnico.  
-🎓 Graduanda em **Sistemas de Informação (UFVJM)**, com base em engenharia de software que me permite ir do banco de dados à entrega reprodutível em produção.  
-🔬 Ex-bolsista de Iniciação Científica (**FAPEMIG**), atuando com modelos de **Machine Learning (Random Forest)** e proposta de arquitetura para análise automatizada de imagens.  
-🚀 Atuação como **Líder de Tecnologia** na entrega em produção do sistema **Mural de Egressos (DECOM/UFVJM)** em servidor Apache 2, além de experiência prática com fluxo colaborativo via Git Flow, code reviews e sprints.  
+
 🌱 Aprofundando estudos em **SQL analítico, Power BI, Python para dados, estatística e inglês técnico** (além de japonês por interesse pessoal).
 
 ## 🚀 Tecnologias & Ferramentas
