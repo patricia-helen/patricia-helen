@@ -2,8 +2,8 @@
 
 **Analista de Dados | SQL, PostgreSQL, Power BI & Python**
 
-📊 Atuação voltada a **Análise de Dados, SQL, Power BI e Python**, unindo modelagem relacional, visualização de dados e fundamentos de software para estruturar informações e apoiar decisões com rigor técnico.  
-🌱 Aprofundando estudos em **SQL analítico, Power BI, Python para dados, estatística e inglês técnico** (além de japonês por interesse pessoal).
+📊 Atuação voltada a Análise de Dados, SQL, Power BI e Python, unindo modelagem relacional, visualização de dados e fundamentos de software para estruturar informações e apoiar decisões com rigor técnico.  
+🌱 Aprofundando estudos em SQL analítico, Power BI, Python para dados, estatística e inglês técnico (além de japonês por interesse pessoal).
 
 ## 🚀 Tecnologias & Ferramentas
 
